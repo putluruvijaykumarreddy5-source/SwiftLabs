@@ -31,6 +31,7 @@ This repository contains my journey of learning **iOS Development using Swift an
 
 ## 📂 Projects
 - **demoSwift** – My first Swift and iOS practice project.
+- Bank Management System
 
 ## 🎯 Goal
 To become a professional iOS Developer by learning Swift, building real-world applications, and improving my development skills.
